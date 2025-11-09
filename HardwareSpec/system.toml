@@ -1,0 +1,11 @@
+[physical]
+die_footprint =	14_400			# in um2 
+
+num_pe_layers = 1				# number of layers
+num_mem_layers = 16				# number of layers
+num_int_layers = 6				# number of layers
+
+
+[logical]
+mac_R = 1					    # number of mac rows per PE
+mac_C = 16						# number of mac cols per PE

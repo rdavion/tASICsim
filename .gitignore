@@ -1,0 +1,72 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Personal Config
+*.md
+
+# Python packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyTorch model files
+*.pkl
+*.pt2
+*.pk2
+*.pt
+*.pth
+
+# Logs and output files
+*.log
+*.out
+*.csv
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Environment files
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Data and model directories
+data/
+models/
+logs/
+plots/ 
+bandwidth_vs_energy_and_latency.png
+
+# Generated graphs and plots
+Testing/simulation_logs/
+Testing/simulation_plots/
+mac_utilization_*.png
+mac_utilization.png
+*.png 

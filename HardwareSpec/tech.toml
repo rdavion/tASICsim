@@ -1,0 +1,29 @@
+[pe]
+energy = 71.8						# fJ per MAC operation 
+precision = 8						# bit precision
+clk_freq = 3.3						# GHz
+footprint = 225						# um2 
+
+[mem]
+RRAM_read_energy = 2.3				# fJ per bit
+RRAM_write_energy = 940				# fJ per bit
+GCRAM_read_energy = 0.946			# fJ per bit
+GCRAM_write_energy = 0.902			# fJ per bit
+GCRAM_refresh_energy = 0.476		# fJ per bit
+GCRAM_retention = 2.4				# us
+GCRAM_capacity = 10					# Mbits
+RRAM_read_bw = 0.2422				# Gbps per um2; total 0.4844 now assuming half
+RRAM_write_bw = 0.2422				# Gbps per um2; total 0.4844 now assuming half
+GCRAM_read_bw = 0.2422				# Gbps per um2; total 0.4844 now assuming half
+GCRAM_write_bw = 0.2422				# Gbps per um2; total 0.4844 now assuming half
+clk_freq = 0.500					# GHz
+footprint = 3_600					# um2
+
+[int]
+read_energy = 0.48 				# fJ per bit
+RRAM_read_bw = 0.1588			# Gbps per um2; total 0.3175 now assuming half
+GCRAM_read_bw = 0.1588			# Gbps per um2; total 0.3175 now assuming half
+write_energy = 0.48 			# fJ per bit
+RRAM_write_bw = 0.1588			# Gbps per um2; total 0.3175 now assuming half
+GCRAM_write_bw = 0.1588			# Gbps per um2; total 0.3175 now assuming half
+clk_freq = 0.500				# GHz
